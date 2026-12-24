@@ -34,6 +34,14 @@ You get three continues. Four clover leaves make one more.
 
 There is also support for a gamepad and for touch screens.
 
+## Full screen on a phone
+
+**iPhone:** open the game in Safari, tap Share, then *Add to Home Screen* (it can be under *More*), then *Add*. Start the game from its new icon.
+
+**Android:** open the game in Chrome, tap the three dots, then *Add to Home screen* or *Install app*. In the browser, the game also goes full screen when you press Start.
+
+Hold the phone sideways.
+
 ## Run it on your own computer
 
 Download the files, open a terminal in the folder and start a small web server:
